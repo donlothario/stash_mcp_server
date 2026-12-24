@@ -558,7 +558,7 @@ def register_tools(mcp: FastMCP) -> None:
 
         return {
             "connected": connected,
-            "endpoint": get_stash_interface()._server_url  # type: ignore
+            "endpoint": get_stash_interface().url  # type: ignore
             if connected else None,
             "performer_cache": {
                 "hits": performer_cache_info.hits,
